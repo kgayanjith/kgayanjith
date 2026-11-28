@@ -1,166 +1,105 @@
+<!-- Header -->
+<h1 align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=28&pause=1000&color=00F5FF&center=true&vCenter=true&width=600&lines=I'm+Kalindu+Gayanjith!;" alt="Typing SVG" />
+</h1>
+<p align="center">
+  <img src="https://img.shields.io/badge/Full--Stack%20Developer-0D6EFD?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/AI%20Integration-0D6EFD?style=for-the-badge"/>
+</p>
+
+<!-- About Me -->
+<div align="center">
+
+###  About Me
+
+🚀 **Passionate Web Developer** crafting modern, responsive web apps  
+
+
+🤖 **Exploring:** AI-driven web experiences  
+
+✨ **Goal:** Build apps that delight users & solve real problems  
+
+📬 **Reach me:** [kalindugayanjith@gmail.com](mailto:kalindugayanjith@gmail.com)  
+
+</div>
  
-<div align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:6C63FF,50:8B5CF6,100:00D4FF&height=220&section=header&text=Kalindu%20Gayanjith&fontSize=48&fontColor=ffffff&fontAlignY=38&desc=Software%20Engineer%20%7C%20UI%2FUX%20Designer%20%7C%20AI%20Enthusiast&descSize=16&descAlignY=58&animation=fadeIn" width="100%" />
-
-<a href="https://git.io/typing-svg">
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&duration=3000&pause=1000&color=8B9CFF&center=true&vCenter=true&width=650&lines=Building+Digital+Experiences+%F0%9F%9A%80;Engineering+Modern+Web+Applications+%F0%9F%92%BB;Exploring+Artificial+Intelligence+%F0%9F%A4%96;Turning+Ideas+Into+Real+Products+%E2%9C%A8" alt="Typing SVG" />
-</a>
-
-<br/>
-
-<a href="https://kalindugayanjith.com/">
-<img src="https://img.shields.io/badge/Portfolio-Visit%20Website-6C63FF?style=for-the-badge&logo=vercel&logoColor=white" />
-</a>
-<a href="https://www.linkedin.com/in/kalindugayanjith/">
-<img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
-</a>
-<a href="https://github.com/kgayanjith">
-<img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" />
-</a>
-
-<img src="https://komarev.com/ghpvc/?username=kgayanjith&label=PROFILE%20VIEWS&color=8B5CF6&style=flat-square" alt="Profile Views" />
-
-</div>
 
 ---
 
-## 👨‍💻 About Me
-
-I'm **Kalindu Gayanjith**, a Software Engineer and UI/UX Designer passionate about building meaningful digital products through technology, creativity, and problem-solving.
-
-With 2+ years of hands-on software development experience, I work across frontend development, backend integrations, application architecture, and interface design.
-
-Currently pursuing an **MSc in Artificial Intelligence at Ural Federal University**, exploring how intelligent technologies can solve practical problems and improve digital experiences.
-
-- 💻 Building modern, scalable web applications.
-- 🎨 Turning Figma designs into responsive user interfaces.
-- ⚙️ Developing backend systems and REST API integrations.
-- 🤖 Exploring Artificial Intelligence and Machine Learning.
-- 🧠 Interested in intelligent automation and AI-powered products.
-- 🚀 Always learning, experimenting, and building something new.
-
-> I believe great software is where engineering, design, and innovation come together.
-
----
-
-## 🛠️ Tech Stack & Tools
-
-### Frontend Development
-
-<p>
-<img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,vue,tailwind,bootstrap,materialui&perline=10" />
-</p>
-
-### Backend Development
-
-<p>
-<img src="https://skillicons.dev/icons?i=php,laravel,python,fastapi,nodejs&perline=10" />
-</p>
-
-### Database & Development Tools
-
-<p>
-<img src="https://skillicons.dev/icons?i=mysql,postgres,git,github,gitlab,postman,vscode,figma&perline=10" />
-</p>
-
-### AI & Machine Learning
-
-<p>
-<img src="https://skillicons.dev/icons?i=python,tensorflow,opencv&perline=10" />
+<!-- Social Links -->
+<p align="center">
+  <a href="https://linkedin.com/in/kalindugayanjith" target="_blank">
+    <img src="https://img.shields.io/badge/-linkedin-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+  </a>
+  <a href="mailto:kalindugayanjith@gmail.com">
+    <img src="https://img.shields.io/badge/-Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
+  </a>
+ <a href="https://kalindugayanjith.com/" target="_blank">
+  <img src="https://img.shields.io/badge/-Portfolio-000000?style=for-the-badge&logo=appveyor&logoColor=00F5FF"/>
+</a>
 </p>
 
 ---
 
-## 🚀 Featured Projects
-
-### 🍔 Foodzy — Food Delivery Platform
-A modern food delivery experience focused on intuitive interfaces and seamless customer interactions.
-
-**Focus:** UI/UX · Web Development · Responsive Design
-
-### 🤖 ResiliMart — AI-Powered Supply Chain ERP
-An intelligent ERP platform designed to monitor supply chain risks and provide AI-driven insights using external information such as weather, news, and operational disruptions.
-
-**Focus:** Laravel · Vue.js · MySQL · AI Integration
-
-### ✨ Glamaroo
-A modern digital platform focused on delivering an engaging user experience and polished interface design.
-
-**Focus:** UI/UX · Frontend Development
-
-### 🏠 LankaLayouts
-A web-based project focused on presenting property and layout-related information through a modern digital experience.
-
-**Focus:** Web Development · Interface Design
-
-### 🖼️ AI Profile Photo Validator
-An AI-powered image validation service built with FastAPI and computer vision models to evaluate profile images against automated validation criteria.
-
-**Focus:** Python · FastAPI · Computer Vision
+<!-- Tech Stack -->
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=html,css,js,react,vue,laravel,php,python,mysql,figma,git" />
+</p>
 
 ---
 
-## 📊 GitHub Statistics
+<!-- GitHub Stats -->
 
-<div align="center">
-
-<a href="https://github.com/kgayanjith">
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=kgayanjith&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&rank_icon=github" />
-</a>
-
-<a href="https://github.com/kgayanjith">
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=kgayanjith&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" />
-</a>
-
-<br/>
-
-<img src="https://streak-stats.demolab.com?user=kgayanjith&theme=tokyonight&hide_border=true" width="75%" />
-
-</div>
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=kgayanjith&show_icons=true&theme=react&hide_border=true&bg_color=0D1117&title_color=00F5FF&icon_color=00F5FF" height="170"/>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=kgayanjith&layout=compact&theme=react&hide_border=true&bg_color=0D1117&title_color=00F5FF" height="170"/>
+</p>
 
 ---
 
-## 📈 Contribution Activity
-
-<div align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=kgayanjith&theme=tokyo-night&hide_border=true&area=true" width="100%" />
-
-</div>
+<!-- Streak & Trophies -->
+<p align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com?user=kgayanjith&theme=react&hide_border=true&background=0D1117&ring=00F5FF&fire=00F5FF" width="48%"/>
+  <img src="https://github-profile-trophy.vercel.app/?username=kgayanjith&theme=algolia&no-bg=true&no-frame=true&row=1&column=5" width="48%"/>
+</p>
 
 ---
 
-## 🎯 Currently Exploring
+<!-- Activity Graph -->
 
-- Artificial Intelligence & Machine Learning
-- AI-powered automation and intelligent systems
-- Modern frontend architectures
-- Scalable application development
-- Building better digital product experiences
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=kgayanjith&bg_color=0D1117&color=00F5FF&line=00F5FF&point=FFFFFF&area=true&hide_border=true" />
+</p>
 
 ---
 
-## 🤝 Let's Connect
+<!-- Featured Projects -->
 
-I'm always interested in connecting with developers, designers, and people working on interesting technology.
+<p align="center">
+  <a href="https://github.com/kgayanjith/pandas-assignment-solutions">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=kgayanjith&repo=pandas-assignment-solutions&theme=react&bg_color=0D1117&title_color=00F5FF&hide_border=true" />
+  </a>
+  <a href="https://github.com/kgayanjith/chat_bot">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=kgayanjith&repo=chat_bot&theme=react&bg_color=0D1117&title_color=00F5FF&hide_border=true" />
+  </a>
+</p>
 
-<div align="center">
+---
 
-<a href="https://kalindugayanjith.com/">
-<img src="https://img.shields.io/badge/Website-6C63FF?style=for-the-badge&logo=googlechrome&logoColor=white" />
-</a>
-<a href="https://www.linkedin.com/in/kalindugayanjith/">
-<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
-</a>
-<a href="https://github.com/kgayanjith">
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
-</a>
+<p align="center">
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=20&duration=4000&pause=500&color=00F5FF&width=600&lines=Thanks+for+visiting+my+profile!;Have+a+great+day!" alt="Footer Animation" />
+</p>
 
-<br/><br/>
+---
 
-### ✨ "Design with purpose. Build with passion. Innovate with AI."
+<!-- Footer -->
+<p align="center">
+  <img src="https://i.imgur.com/dBaSKWF.gif" height="20" width="100%">
+</p>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00D4FF,50:8B5CF6,100:6C63FF&height=120&section=footer" width="100%" />
+<p align="center">
+  <img src="https://img.shields.io/github/followers/kgayanjith?label=Followers&style=social" alt="GitHub Badge" />
+  <img src="https://komarev.com/ghpvc/?username=kgayanjith&color=00F5FF&style=flat-square&label=Profile+Views"/>
+</p>
 
-</div>
+<p align="center">✨ “Code. Create. Repeat.” ✨</p>
